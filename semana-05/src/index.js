@@ -1,0 +1,1 @@
+console.log("Projeto Backend Node.js SCTEC iniciado com sucesso!");

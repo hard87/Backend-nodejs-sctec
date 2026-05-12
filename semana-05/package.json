@@ -1,0 +1,19 @@
+{
+  "name": "backend-nodejs-sctec",
+  "version": "1.0.0",
+  "description": "Projeto básico em Node.js desenvolvido durante a trilha Backend Node.js SCTEC.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "backend",
+    "javascript",
+    "sctec"
+  ],
+  "author": "Junior Godoi",
+  "license": "ISC",
+  "type": "commonjs"
+}
